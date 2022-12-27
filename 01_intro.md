@@ -5,8 +5,7 @@
 This is *new*
 
 <code>
-    <html>
-      <head>
-      </head>
-    </html>
+    ! [ -e /content ] && pip install -Uqq fastbook
+    import fastbook
+    fastbook.setup_book()
 </code>
