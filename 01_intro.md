@@ -4,7 +4,7 @@
 
 The following is a code block with comments in it
 
-> :bulb: **Tip:**
+:bulb:
 
 ~~~
      # This is comment for the first line
