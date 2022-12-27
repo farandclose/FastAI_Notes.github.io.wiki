@@ -2,10 +2,11 @@
 
 ## This is the second line
 
-This is *new*
+The following is a code block with comments in it
 
-'
+'''
+    # This is comment for the first line
     ! [ -e /content ] && pip install -Uqq fastbook
     import fastbook
     fastbook.setup_book()
-'
+'''
