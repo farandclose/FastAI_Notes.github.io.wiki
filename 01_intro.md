@@ -1,5 +1,3 @@
+# Notes from the first chapter
 
-
-! [ -e /content ] && pip install -Uqq fastbook
-import fastbook
-fastbook.setup_book()
+## This is the second line
